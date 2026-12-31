@@ -1,0 +1,4 @@
+{"P1":{"gross":1000000,"salaried":true,"deductions":{"investments":150000,"health":25000}},
+ "P2":{"gross":1300000,"salaried":true,"deductions":{"investments":150000,"health":25000}},
+ "P3":{"gross":1800000,"salaried":true,"deductions":{"investments":150000,"health":25000,"home_loan_interest":200000}},
+ "P4":{"turnover":25000000,"digital":25000000,"salaried":false,"deductions":{"investments":150000}}}
